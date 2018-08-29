@@ -17,7 +17,7 @@ GEAR::
 * [FileUtils](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/FileUtils)
 
 GEAR::GRAPHICS::
-* Camera
+* [Camera](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/Camera)
 * Index Buffer
 * Light
 * Object
