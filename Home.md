@@ -13,7 +13,7 @@ Inspired by Yan Chernikov's (aka TheCheno) Sparky Game Engine and its series.
 Index of Namespaces, Classes and Structs
 
 GEAR::
-* DebugOpenGL
+* [DebugOpenGL](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/DebugOpenGL)
 * FileUtils
 
 GEAR::GRAPHICS::
