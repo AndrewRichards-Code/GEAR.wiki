@@ -25,7 +25,7 @@ The constructor also calls:
 There are five methods:
 
 * void UpdateCameraPosition(); - Updates and passes the camera's position to the shader for lighting.
-* void CalcuateLookAround(float yaw, float pitch, float roll); - Updates m_Forward from the yam, pitch and roll data.
+* void CalcuateLookAround(float yaw, float pitch, float roll); - Updates m_Forward from the yaw, pitch and roll data.
 * void DefineView(); - Updates and passes the view matrix to the shader; calls LookAt();.
 * void DefineProjection(float fov, float aspectRatio, float zNear, float zFar); - Defines a perspective projection matrix.
 * void DefineProjection(float left, float right, float bottom, float top, float near, float far); - Defines a orthographic projection matrix.
