@@ -14,7 +14,7 @@ Index of Namespaces, Classes and Structs
 
 GEAR::
 * [DebugOpenGL](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/DebugOpenGL)
-* FileUtils
+* [FileUtils](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/FileUtils)
 
 GEAR::GRAPHICS::
 * Camera
