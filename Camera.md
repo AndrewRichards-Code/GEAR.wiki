@@ -28,7 +28,7 @@ There are five methods:
 * void CalcuateLookAround(float yaw, float pitch, float roll); - Updates m_Forward from the yaw, pitch and roll data.
 * void DefineView(); - Updates and passes the view matrix to the shader; calls LookAt();.
 * void DefineProjection(float fov, float aspectRatio, float zNear, float zFar); - Defines a perspective projection matrix.
-* void DefineProjection(float left, float right, float bottom, float top, float near, float far); - Defines a orthographic projection matrix.
+* void DefineProjection(float left, float right, float bottom, float top, float near, float far); - Defines an orthographic projection matrix.
 * ARM::Mat4 LookAt(const ARM::Vec3& CamPos, const ARM::Vec3& CamLookDir, const ARM::Vec3& up); - Create a view matrix.
 
 
