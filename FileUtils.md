@@ -10,9 +10,9 @@ There is one struct:
 
 There are two methods:
 
-* FileUtils::read_file() - This opens a .txt file and reads the whole file into a std::string. Useful for shader and other text files.
+* read_file() - This opens a .txt file and reads the whole file into a std::string. Useful for shader and other text files.
 
-* FileUtils::read_obj() - This opens a .obj file and read the content into a the ObjData struct and creates the data for the unique vertices. This parse can expect vertices, texCoords, normals data and face data (either in positive or negative indices). 
+* read_obj() - This opens a .obj file and read the content into a the ObjData struct and creates the data for the unique vertices. This parse can expect vertices, texCoords, normals data and face data (either in positive or negative indices). 
 
 Note: In the face date, each vertex index must be associated with its unique set of texCoords and normals indices.
 Though a texCoords and normals index can be associated with many vertex indices.
