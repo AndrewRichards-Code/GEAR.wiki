@@ -18,7 +18,7 @@ GEAR::
 
 GEAR::GRAPHICS::
 * [Camera](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/Camera)
-* [Index Buffer](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/Index Buffer)
+* [IndexBuffer](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/IndexBuffer)
 * Light
 * Object
 * Renderer
