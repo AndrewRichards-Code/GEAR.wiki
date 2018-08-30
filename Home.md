@@ -24,8 +24,8 @@ GEAR::GRAPHICS::
 * Renderer
 * Shader
 * Texture
-* VertexArray
-* VertexBuffer
+* [VertexArray](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/VertexArray)
+* [VertexBuffer](https://github.com/AndrewRichards-Code/GEAR_CORE/wiki/VertexBuffer)
 * Window
 * GLFWWindow
 
