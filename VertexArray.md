@@ -4,10 +4,10 @@ An OpenGL specific class, that creates a Vertex Array Objects for submission to 
 
 There are four #defines:
 
-*e GEAR_BUFFER_POSITIONS 0
-* GEAR_BUFFER_TEXTCOORDS 1
-* GEAR_BUFFER_NORMALS 2
-* GEAR_BUFFER_COLOUR 3
+* GEAR_BUFFER_POSITIONS
+* GEAR_BUFFER_TEXTCOORDS
+* GEAR_BUFFER_NORMALS
+* GEAR_BUFFER_COLOUR
 
 These are used for the index into the layout in the shader.
 
