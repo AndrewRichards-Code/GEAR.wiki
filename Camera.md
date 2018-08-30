@@ -4,8 +4,8 @@ This camera defines the type, position and direction of the camera.
 
 There are two #defines:
 
-* GEAR_CAMERA_PERSPECTIVE 0
-* GEAR_CAMERA_ORTHOGRAPHIC 1
+* GEAR_CAMERA_PERSPECTIVE 
+* GEAR_CAMERA_ORTHOGRAPHIC
 
 These force the correct use of the overloaded function DefineProjection();
 
