@@ -1,2 +1,2 @@
-GAER: Gear Engine Andrew Richards
-For Windows (x86/x64) using OpenGL 4.5+
+GEAR: Gear Engine Andrew Richards
+For Windows(x64) using D3D12 or Vulkan via MIRU
